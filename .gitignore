@@ -1,0 +1,19 @@
+﻿# 构建产物
+/target/
+/dist/
+/_tools/
+/bin/
+/_ref/
+
+# 临时文件
+/tmp/
+*.log
+*.png
+*.tmp
+*.amr
+
+# 编辑器/系统
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

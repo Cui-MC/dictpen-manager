@@ -1,0 +1,9 @@
+# 链接器：WinLibs MinGW 的 gcc
+# （Rust 自带 self-contained 链接器只有链接库，缺启动对象与 Windows import 库）
+#
+# 注意：项目若位于含中文的路径，MinGW ld 无法读取输出路径，
+# 请用 build.ps1 在 ASCII 路径构建（脚本会自动生成此文件并写入本机路径）。
+#
+# 手动构建时，把 linker 换成你本机 WinLibs 的 gcc 绝对路径，例如：
+# linker = "C:\\path\\to\\mingw64\\bin\\x86_64-w64-mingw32-gcc.exe"
+[target.x86_64-pc-windows-gnu]
